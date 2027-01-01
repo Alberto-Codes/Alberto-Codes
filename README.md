@@ -11,7 +11,7 @@ All ten packages and the write-ups are at [alberto.codes](https://alberto.codes)
 ### Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Three teams of local agents built the same tool. All had green tests. Two were wrong.](https://alberto.codes/blog/2026-12-31-agensh-on-bazzite)
 - [The captions of a 6-million-view AI video never say &quot;ChatGPT&quot;](https://alberto.codes/blog/2026-12-24-the-captions-of-a-6-million-view-ai-video-never-say-chatgpt)
 - [I gave urgent receipts priority. The bulk import paid for it.](https://alberto.codes/blog/2026-10-28-urgent-receipts-bulk-import)
-- [I sent my 4090 six receipts a second. The queue kept growing.](https://alberto.codes/blog/2026-10-27-nemotron-the-queue-kept-growing)
 <!-- BLOG-POST-LIST:END -->
